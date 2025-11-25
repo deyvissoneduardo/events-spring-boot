@@ -2,6 +2,8 @@ package br.com.events.deyvisson.events.model;
 
 import jakarta.persistence.*;
 
+import java.util.List;
+
 @Entity
 @Table(name = "tbl_user")
 public class User {
@@ -15,7 +17,6 @@ public class User {
 
     @Column(name = "user_email", length = 255, nullable = false, unique = true)
     private String email;
-
 
     public Integer getUserId() {
         return userId;

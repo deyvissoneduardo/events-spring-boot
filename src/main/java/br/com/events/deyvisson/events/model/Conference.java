@@ -10,10 +10,10 @@ public class Conference {
     @Column(name = "id_conference")
     private Integer id;
 
-    @Column(length = 100)
+    @Column(name = "name", length = 100, nullable = false)
     private String name;
 
-    @Column(length = 100)
+    @Column(name = "address", length = 100, nullable = false)
     private String address;
 
     public Integer getId() {
